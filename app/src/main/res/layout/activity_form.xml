@@ -96,6 +96,8 @@
                 android:paddingHorizontal="14dp"
                 android:background="@drawable/bg_form_input"
                 android:hint="Masukkan nama lengkap"
+                android:textColor="#000000"
+                android:textColorHint="#999999"
                 android:textSize="14sp"
                 android:inputType="textPersonName"/>
 
