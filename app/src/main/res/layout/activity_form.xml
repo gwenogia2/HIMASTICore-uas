@@ -118,6 +118,8 @@
                 android:paddingHorizontal="14dp"
                 android:background="@drawable/bg_form_input"
                 android:hint="Masukkan NIM"
+                android:textColor="#000000"
+                android:textColorHint="#999999"
                 android:textSize="14sp"
                 android:inputType="text"/>
 
@@ -138,6 +140,8 @@
                 android:paddingHorizontal="14dp"
                 android:background="@drawable/bg_form_input"
                 android:hint="Contoh: 2023"
+                android:textColor="#000000"
+                android:textColorHint="#999999"
                 android:textSize="14sp"
                 android:inputType="number"/>
 
@@ -177,6 +181,8 @@
                 android:paddingHorizontal="14dp"
                 android:background="@drawable/bg_form_input"
                 android:hint="Contoh: BPH, Ristek, Kominfo"
+                android:textColor="#000000"
+                android:textColorHint="#999999"
                 android:textSize="14sp"/>
 
             <TextView
@@ -196,6 +202,8 @@
                 android:paddingHorizontal="14dp"
                 android:background="@drawable/bg_form_input"
                 android:hint="Masukkan jabatan"
+                android:textColor="#000000"
+                android:textColorHint="#999999"
                 android:textSize="14sp"/>
 
         </LinearLayout>
@@ -234,6 +242,8 @@
                 android:paddingHorizontal="14dp"
                 android:background="@drawable/bg_form_input"
                 android:hint="Masukkan nomor WhatsApp"
+                android:textColor="#000000"
+                android:textColorHint="#999999"
                 android:textSize="14sp"
                 android:inputType="phone"/>
 
@@ -254,6 +264,8 @@
                 android:paddingHorizontal="14dp"
                 android:background="@drawable/bg_form_input"
                 android:hint="nama@email.com"
+                android:textColor="#000000"
+                android:textColorHint="#999999"
                 android:textSize="14sp"
                 android:inputType="textEmailAddress"/>
 
