@@ -35,4 +35,4 @@ Fitur utama HIMASTICore meliputi:
 
 ---
 
-*Developed as a final project for the Mobile Programming course.*
+*Dikembangkan untuk memenuhi syarat ujian akhir mata kuliah Mobile Programming.*
